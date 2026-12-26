@@ -1,16 +1,21 @@
 // ==UserScript==
 // @name         Gemini <-> Local LLM Bridge (EN/ZH)
 // @name:zh-CN   Gemini <-> 本地大模型双向联动 (中英双语)
-// @namespace    https://github.com/
-// @version      2.0
+// @namespace    https://github.com/lihardy/gemini-local-llm-bridge
+// @version      2.0.1
 // @description  Auto-detect local LLMs (Ollama/LM Studio/vLLM/llama.cpp) and bridge them with Gemini Web (Selection, Full Reply & Auto-Loop).
 // @description:zh-CN 自动探测本地大模型端口与模型列表，支持划词发送、全页抓取及与网页版 Gemini 自动互聊。
+// @homepageURL  https://github.com/lihardy/gemini-local-llm-bridge
+// @supportURL   https://github.com/lihardy/gemini-local-llm-bridge/issues
+// @updateURL    https://raw.githubusercontent.com/lihardy/gemini-local-llm-bridge/main/gemini-local-llm-bridge.user.js
+// @downloadURL  https://raw.githubusercontent.com/lihardy/gemini-local-llm-bridge/main/gemini-local-llm-bridge.user.js
 // @match        https://gemini.google.com/*
 // @run-at       document-idle
 // @grant        GM_xmlhttpRequest
 // @connect      127.0.0.1
 // @connect      localhost
 // ==/UserScript==
+
 
 (function () {
     'use strict';
